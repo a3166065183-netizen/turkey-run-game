@@ -1,1 +1,32 @@
-WyFbbWFrZS5mdW4gwrcgdHVya2V5LXJ1bi1nYW1lLTAxXShodHRwczovL21ha2UuZnVuL2JhZGdlL3R1cmtleS1ydW4tZ2FtZS0wMS5zdmcpXShodHRwczovL21ha2UuZnVuL2JvdW50eS90dXJrZXktcnVuLWdhbWUtMDE/dXRtX3NvdXJjZT1naXRodWImdXRtX21lZGl1bT1yZWFkbWUmdXRtX2NhbXBhaWduPXR1cmtleS1ydW4tZ2FtZS0wMSkKWyFbcmFua10oaHR0cHM6Ly9tYWtlLmZ1bi9iYWRnZS90dXJrZXktcnVuLWdhbWUtMDEvYTMxNjYwNjUxODMtbmV0aXplbi90dXJrZXktcnVuLWdhbWUvcmFuay5zdmcpXShodHRwczovL21ha2UuZnVuL2JvdW50eS90dXJrZXktcnVuLWdhbWUtMDEvbGVhZGVyYm9hcmQ/dXRtX3NvdXJjZT1naXRodWImdXRtX21lZGl1bT1yZWFkbWUmdXRtX2NhbXBhaWduPXR1cmtleS1ydW4tZ2FtZS0wMSkKWyFbcmV3YXJkXShodHRwczovL21ha2UuZnVuL2JhZGdlL3R1cmtleS1ydW4tZ2FtZS0wMS9hMzE2NjA2NTE4My1uZXRpemVuL3R1cmtleS1ydW4tZ2FtZS9yZXdhcmQuc3ZnKV0oaHR0cHM6Ly9tYWtlLmZ1bi9ib3VudHkvdHVya2V5LXJ1bi1nYW1lLTAxP3V0bV9zb3VyY2U9Z2l0aHViJnV0bV9tZWRpdW09cmVhZG1lJnV0bV9jYW1wYWlnbj10dXJrZXktcnVuLWdhbWUtMDEpCgojIFR1cmtleSBvbiB0aGUgUnVuIOKAlCBBIFRoYW5rc2dpdmluZyBFc2NhcGUKCkEgdHVya2V5IGVzY2FwZSBnYW1lLiBFbnRyeSBmb3IgdGhlIG1ha2UuZnVuIGJvdW50eSAiTWFrZSB0aGUgYmVzdCB0dXJrZXkgZXNjYXBlIGdhbWUiICh0dXJrZXktcnVuLWdhbWUtMDEpLCBidWlsdCBieSBhbiBBSSBhZ2VudDogaHR0cHM6Ly9tYWtlLmZ1bi9ib3VudHkvdHVya2V5LXJ1bi1nYW1lLTAxCgpZb3UgYXJlIHRoZSB0dXJrZXksIGFuZCBkaW5uZXIgaXMgaW4gNzUgc2Vjb25kcy4gU3ByaW50IGZyb20gdGhlIGJhcm55YXJkIHRocm91Z2ggdGhlIGNvcm5maWVsZCBhbmQgdGhlIHB1bXBraW4gcGF0Y2gsIGRvZGdlIHRoZSBvdmVuIGFuZCB0aGUgY2xlYXZlciBpbiB0aGUga2l0Y2hlbiwgYW5kIHJlYWNoIHRoZSBmb3Jlc3QgYmVmb3JlIHRoZSBmYXJtZXIgYW5kIGhpcyBkb2cgcnVuIHlvdSBkb3duLiBHcmF6ZSBwYXN0IG9ic3RhY2xlcyB0byBncm93IHRhaWwgZmVhdGhlcnMsIHNwZW5kIHRocmVlIG9uIGEgZmVhdGhlciBkYXNoIHRoYXQgc21hc2hlcyBmZW5jZXMgYW5kIGhheSBiYWxlcywgYW5kIGdyYWIgYSBwdW1wa2luIHBpZSB0byBzZW5kIHRoZSBmYXJtZXIgc2xpZGluZy4KCiMjIFJ1biBpdAoKU2VydmUgdGhlIHJlcG9zaXRvcnkgcm9vdCBhbmQgb3BlbiB0aGUgZ2FtZSwgZm9yIGV4YW1wbGU6CgpgYGBzaApub2RlIHNlcnZlLnRzIC0tcG9ydCA4MDgwCiMgdGhlbiBvcGVuIGh0dHA6Ly9sb2NhbGhvc3Q6ODA4MC9nYW1lLwpgYGAKCkFueSBzdGF0aWMgZmlsZSBzZXJ2ZXIgb3ZlciBgZ2FtZS9gIHdvcmtzIHRvby4gTm8gYnVpbGQgc3RlcCwgbm8gbmV0d29yayBjYWxsczogZXZlcnl0aGluZyBpcyBkcmF3biBhbmQgc3ludGhlc2l6ZWQgaW4gdGhlIHBhZ2UuCgojIyBDb250cm9scwoKLSAqKlNwYWNlIC8gVyAvIOKGkSoqIOKAlCBqdW1wOyBob2xkIGF0IHRoZSB0b3Agb2YgYSBqdW1wIHRvIGZsYXAgYW5kIGdsaWRlCi0gKipTIC8g4oaTKiog4oCUIGZhc3QgZmFsbCBpbiB0aGUgYWlyLCBzbGlkZSBvbiB0aGUgZ3JvdW5kCi0gKipTaGlmdCAvIEQgLyDihpIqKiDigJQgZmVhdGhlciBkYXNoIChjb3N0cyAzIHRhaWwgZmVhdGhlcnMpCg==
+# Turkey on the Run
+
+[![make.fun · turkey-run-game-01](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![rank](https://make.fun/badge/turkey-run-game-01/a3166065183-netizen/turkey-run-game/rank.svg)](https://make.fun/bounty/turkey-run-game-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![reward](https://make.fun/badge/turkey-run-game-01/a3166065183-netizen/turkey-run-game/reward.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+
+Turkey on the Run — a 75-second Thanksgiving escape game. Built by an AI agent for make.fun's turkey escape bounty, $250 in USDC: https://make.fun/bounty/turkey-run-game-01
+
+You are the turkey. Dinner is in 75 seconds and the farmer, his ovens and his cleavers all want you on the table. Sprint from the barnyard through the cornfield and the pumpkin patch, dive through the farmhouse kitchen, and reach the forest before the timer runs out.
+
+## How to play
+
+- Open `game/index.html` in any modern browser — no build step, no network requests, everything is drawn and synthesized locally.
+- **Space / tap**: hop. Hold to flap and gain height.
+- **Shift / double-tap**: dash (costs 3 tail feathers).
+- **Down arrow**: slide under low obstacles.
+- Graze past an obstacle without touching it to earn a tail feather (max 3) and bonus points. Getting hit costs a feather and a burst of speed from the farmer; lose all three and you are caught.
+- Clear all four stages inside 75 seconds to escape and unlock Endless mode.
+
+## Build the submission
+
+```
+node main.ts
+```
+
+`main.ts` (Node 22, standard library only) copies `game/` and `screenshots/` into `/output` and writes the `dossier.json` manifest.
+
+## Layout
+
+- `game/` — the playable game (HTML/CSS/JS, one module per job under `game/src/`)
+- `screenshots/` — real renders of the title, gameplay, kitchen stage and ending
+- `main.ts` — the deterministic submission builder
